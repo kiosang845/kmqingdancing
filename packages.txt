@@ -1,0 +1,13 @@
+libgl1
+libegl1
+libgomp1
+libx11-6
+libxext6
+libxcb1
+libxau6
+libxdmcp6
+libsm6
+libice6
+libxrender1
+libxfixes3
+libxinerama1
